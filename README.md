@@ -51,6 +51,7 @@ Resources to quickly get started and running for different domains. Updated to w
 9. After that you'll start growing urself
 
 ## BE
+0. Install go https://go.dev/learn/ 
 1. get a backend server running that returns pong when you visit http://localhost:8080/ping
 2. Create a GET route that takes in city name and returns the current weather by fetching it from posgres DB
 3. Create a POST route that takes in the weather data and makes a entry of the city.
