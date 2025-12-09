@@ -66,4 +66,6 @@ Bonus: Host this application in docker.
 3. Tab 1 has links to several resourceful youtube channels and courses (mostly free) to follow.
 4. Tab 2 has Repos to understand ,decipher and get Hands-On with algorithms, ML and architectures.
 5. Tab 3 has Research paper and Books to refer - try these only when you have basic understanding via tab 1 and 2.
+
+   
    https://docs.google.com/document/d/1iPpHZxTIYEbuDfGO80aOoIZ85CNC_j5vGaXGW7n7k0g/edit?usp=sharing
