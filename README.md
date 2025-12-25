@@ -69,12 +69,16 @@ npm -v # Should print "11.6.2".
 ## FE (Next JS)
 
 1. Check installation of Node using the following command:
-   `node -v`
+   
+   `node -v # Should print "v24.11.1" or something along those lines`
 1. Initialize a Next.js app using:
+   
    `npx create-next-app@latest my-app --yes`
 1. Navigate into the project directory:
+   
    `cd my-app`
 1. Start the development server:
+   
    `npm run dev`
 1. Open the app on `http://localhost:3000`
 1. There is a `page.tsx` file which is the entry point of your app.
@@ -83,9 +87,10 @@ npm -v # Should print "11.6.2".
 1. Fetch data from the following API and display it in the app:
    `https://jsonplaceholder.typicode.com/users/1/posts`
    - Render the post title and body
+   - Display the title and body inside a bounding box (card-style layout)
+   - Arrange the content horizontally using flexbox
    - Add an image element below the rendered posts
 1. After completing the above, build a simple weather app using any resources you can find.
-
 
 ## BE
 
