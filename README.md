@@ -187,3 +187,22 @@ docker run hello-world
 5. Tab 3 has Research paper and Books to refer - try these only when you have basic understanding via tab 1 and 2.
 
    https://docs.google.com/document/d/1iPpHZxTIYEbuDfGO80aOoIZ85CNC_j5vGaXGW7n7k0g/edit?usp=sharing
+
+## Frontend Task: API Integration and UI Rendering
+
+1. Fetched posts from the API:
+   https://jsonplaceholder.typicode.com/users/1/posts
+
+2. Displayed the fetched posts in the frontend application.
+
+3. Rendered the following for each post:
+   - Title
+   - Body
+
+4. Added an additional image element above the rendered posts as part of the UI.
+
+### Screenshot
+
+<img width="1470" height="800" alt="posts" src="https://github.com/user-attachments/assets/1e49f2b4-6cdf-443c-8cd8-401fb351b463" />
+
+
