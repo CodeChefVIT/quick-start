@@ -72,7 +72,7 @@ npm -v # Should print "11.6.2".
    `node -v #Should print "v24.11.1" or something along those lines`
 1. Init a next JS app using npx create-next-app@latest my-app --yes
 1. cd my-app
-1. npm run dev
+1. `npm run dev`
 1. Then you'll have a thing running on localhost:3000
 1. There's a page.tsx file which is the entry point of ur app
 1. Read and understand it. Modify it a little bit. Understand it properly
