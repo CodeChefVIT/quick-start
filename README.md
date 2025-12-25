@@ -178,3 +178,5 @@ docker run hello-world
 5. Tab 3 has Research paper and Books to refer - try these only when you have basic understanding via tab 1 and 2.
 
    https://docs.google.com/document/d/1iPpHZxTIYEbuDfGO80aOoIZ85CNC_j5vGaXGW7n7k0g/edit?usp=sharing
+
+okay
