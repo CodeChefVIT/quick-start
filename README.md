@@ -1,5 +1,14 @@
 Resources to quickly get started and running for different domains.
 
+## Table of Contents
+
+- [Node](#node)
+- [FE (Next JS)](#fe-next-js)
+- [BE](#be)
+- [WSL (Windows Subsystem for Linux)](#wsl-windows-subsystem-for-linux)
+- [Docker](#docker)
+- [AI , LLMs , MCP](#ai--llms--mcp)
+
 ## Node
 
 1. Install nodeJS and npm:
