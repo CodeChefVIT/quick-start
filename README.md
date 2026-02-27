@@ -5,6 +5,7 @@ Resources to quickly get started and running for different domains.
 - [Node](#node)
 - [FE (Next JS)](#fe-next-js)
 - [BE](#be)
+- [Electron (React + Vite + Tailwind)](#electron-react--vite--tailwind)
 - [WSL (Windows Subsystem for Linux)](#wsl-windows-subsystem-for-linux)
 - [Docker](#docker)
 - [AI , LLMs , MCP](#ai--llms--mcp)
@@ -102,6 +103,37 @@ npm -v # Should print "11.6.2".
 
 You can use all the resources available online, youtube tutorials/videos, GPT, go docs anything to create it.
 Bonus: Host this application in docker.
+
+## Electron (React + Vite + Tailwind)
+
+1. Install electron forge with vite and typescript using `npx create-electron-app@latest my-app --template=vite-typescript`
+2. Install react using:
+
+   ```sh
+   npm install react react-dom
+   npm install -D @types/react @types/react-dom
+   ```
+3. Install tailwind using official postCSS documentation https://tailwindcss.com/docs/installation/using-postcss
+4. In renderer.tsx put:
+
+   ```tsx
+   import React from "react"
+   import ReactDOM from "react-dom/client"
+   import "./index.css"
+
+   function App() {
+   return <h1 className="bg-amber-950 text-red-800">Hello Electron + Vite + React</h1>
+   }
+   ReactDOM.createRoot(document.getElementById("root")!).render(<App />)
+   ```
+5. Add to index.html:
+
+   ```html
+   <div id="root"></div>
+   <script type="module" src="/src/renderer.tsx"></script>
+   ```
+6. `npm start`
+
 
 ## WSL (Windows Subsystem for Linux)
 
